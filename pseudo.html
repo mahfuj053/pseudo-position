@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo</title>
+    <style>
+        h3{
+            color: brown;
+        }
+        /* hover means mouse over */
+        h3:hover{
+            color:green;
+            background-color: red;
+        }
+        /* vitorer likhar clr chng kora, padding dile likha left ba right theke strt houa */
+        input:focus{
+            color: cornflowerblue;
+            /* padding-left: 40px; */
+            outline: 0;
+            border: 5px solid white;
+            /* padding-right: 20px; */
+
+        }
+        /* jeta  visit korbe oita dekhabe */
+        a:visited{
+            color: darkgoldenrod;
+        }
+        /* list er design korar */
+
+        /* li:last-child{
+            background-color: black;
+        } */
+         /* li:first-child{
+            background-color: green;
+         } */
+          
+     li:nth-child(3n){
+        background-color: aquamarine;
+     }
+     li:nth-child(2n){
+        color: red;
+     }
+     li:nth-child(2n+1){
+        font-size:60px ;
+     }
+
+    </style>
+</head>
+<body>
+    <h3>My Heading</h3>
+    <input type="text" name="" id=""><br>
+    <input type="text" name="" id=""><br>
+    <input type="text" name="" id=""><br>
+
+    <a href="https://github.com/mahfuj053">My git repository</a><br>
+    <a href="https://www.britannica.com/place/Madagascar">Madagascar</a>
+    <ul>
+        <li>Alia</li>
+        <li>balia</li>
+        <li>dalia</li>
+        <li>chalia</li>
+        <li>kalia</li>
+        <li>nachia</li>
+        <li>khalia</li>
+    </ul>
+
+    
+</body>
+</html>
